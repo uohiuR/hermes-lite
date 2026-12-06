@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68,<85", "wheel>=0.41,<1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-lite"
+version = "0.1.0"
+description = "A lightweight, embeddable Hermes-style agent library"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1,<3",
+  "pyyaml>=6,<7",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1,<2"]
+dev = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
